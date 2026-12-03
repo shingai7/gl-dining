@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jobs · The Library, Norman OK</title>
+<meta name="description" content="Work at The Library in Norman: bartenders, servers, cooks, barbacks and door staff. Shifts that fit a class schedule.">
+<meta name="theme-color" content="#1F3A2F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600&display=optional">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="index.html">The Library</a>
+    <nav aria-label="Pages"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="visit.html">Visit</a><a href="jobs.html" aria-current="page">Jobs</a></nav>
+  </div>
+</header>
+<main id="main">
+  <header class="page-head">
+    <div class="wrap">
+      <h1>Work behind the bar</h1>
+      <p class="page-sub">We're hiring bartenders, servers, cooks, barbacks and door staff. Shifts work around a class schedule, and every shift comes with a meal.</p>
+    </div>
+  </header>
+  <section class="section careers">
+    <div class="wrap">
+      <form id="jobForm" class="form">
+        <label><span>Full name</span><input id="job-name" autocomplete="name" required></label>
+        <label><span>Email</span><input id="job-email" type="email" autocomplete="email" required></label>
+        <label><span>Phone</span><input id="job-phone" type="tel" autocomplete="tel"></label>
+        <label><span>Position</span><select id="job-role"><option>Bartender</option><option>Server</option><option>Cook</option><option>Barback</option><option>Door / host</option></select></label>
+        <fieldset class="wide"><legend>When can you work?</legend>
+          <label class="check"><input type="checkbox"> Weekdays</label>
+          <label class="check"><input type="checkbox"> Nights</label>
+          <label class="check"><input type="checkbox"> Weekends</label>
+          <label class="check"><input type="checkbox"> Brunch</label>
+        </fieldset>
+        <label class="wide"><span>Experience, and anything else we should know</span><textarea id="job-notes" rows="4"></textarea></label>
+        <label class="wide"><span>Resume (optional)</span><input id="job-resume" type="file"></label>
+        <div class="wide submit-row"><button class="btn btn-solid" type="submit">Send application</button>
+        <p id="jobMsg" class="thanks" tabindex="-1" hidden>Thanks. This is a class demo form, so nothing was actually sent.</p></div>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="mark">The Library</p>
+    <p>607 W Boyd St, Norman, OK 73069<br><a class="link" href="tel:+14053667465">(405) 366-7465</a></p>
+    <p class="fine">A GL Dining restaurant. © 2026. Menu and prices subject to change.</p>
+  </div>
+</footer>
+</body>
+</html>
