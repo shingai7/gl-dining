@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Visit · The Library, Norman OK</title>
+<meta name="description" content="Hours, address and directions for The Library, 607 W Boyd St, Norman, OK. Open daily, until 2am Friday and Saturday.">
+<meta name="theme-color" content="#1F3A2F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600&display=optional">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="index.html">The Library</a>
+    <nav aria-label="Pages"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="visit.html" aria-current="page">Visit</a><a href="jobs.html">Jobs</a></nav>
+  </div>
+</header>
+<main id="main">
+  <header class="page-head">
+    <div class="wrap">
+      <h1>Come by</h1>
+      <p class="page-sub">Across Boyd Street from campus, in the brick house with the green awning.</p>
+    </div>
+  </header>
+  <section class="section wrap visit" data-reveal=".gallery img">
+    <div class="visit-main">
+      <p class="visit-addr">607 W Boyd St<br>Norman, OK 73069</p>
+      <p><a class="link" href="tel:+14053667465">(405) 366-7465</a></p>
+      <p class="status" data-status></p><script>fillStatus()</script>
+      <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Library%20607%20W%20Boyd%20St%20Norman%20OK" target="_blank" rel="noopener">Get directions</a>
+    </div>
+    <table class="hours">
+      <caption>Hours</caption>
+      <tbody id="hours"></tbody>
+    </table><script>fillHours()</script>
+    <div class="gallery" id="gallery"></div><script>fillGallery()</script>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="mark">The Library</p>
+    <p>607 W Boyd St, Norman, OK 73069<br><a class="link" href="tel:+14053667465">(405) 366-7465</a></p>
+    <p class="fine">A GL Dining restaurant. © 2026. Menu and prices subject to change.</p>
+  </div>
+</footer>
+</body>
+</html>
