@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Library · Bar &amp; Grill, Norman OK</title>
+<meta name="description" content="The Library, a bar and grill in a 1920s house across from campus at 607 W Boyd St, Norman. Hand-rolled pizzas, pub food, Oklahoma drafts and a shady patio.">
+<meta name="theme-color" content="#1F3A2F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600&display=optional">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="index.html">The Library</a>
+    <nav aria-label="Pages"><a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="visit.html">Visit</a><a href="jobs.html">Jobs</a></nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <img src="img/library-patio.jpg" width="447" height="447" alt="The Library's brick patio under the trees, with its green awning" fetchpriority="high" decoding="async">
+    <div class="wrap hero-in">
+      <h1><span>The</span> Library</h1>
+      <p class="hero-sub">Bar &amp; grill on Boyd Street, pouring since 1920.</p>
+      <div class="hero-foot">
+        <p class="status" data-status></p><script>fillStatus()</script>
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="menu.html">Read the menu</a>
+          <a class="btn btn-ghost" href="tel:+14053667465">Call (405) 366-7465</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro wrap" data-reveal=".intro-lede, .intro-facts">
+    <p class="intro-lede">An English-style meeting house in a 1920s home across from campus. Hand-rolled pizzas, pub food, a long draft list and a shady patio, heated in winter and misted in summer.</p>
+    <dl class="intro-facts">
+      <div><dt>Find us</dt><dd>607 W Boyd St<br>Norman, OK 73069</dd></div>
+      <div><dt>Happy hour</dt><dd>Every day, 3 to 6pm</dd></div>
+    </dl>
+  </section>
+
+  <section class="section wrap" aria-labelledby="specials-h" data-reveal="h2, .special, .special img">
+    <h2 id="specials-h">This week at the bar</h2>
+    <div class="specials" id="specials-list"></div><script>fillSpecials()</script>
+    <p class="more"><a class="link" href="menu.html">See the full menu</a> · <a class="link" href="visit.html">Hours &amp; directions</a></p>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="mark">The Library</p>
+    <p>607 W Boyd St, Norman, OK 73069<br><a class="link" href="tel:+14053667465">(405) 366-7465</a></p>
+    <p class="fine">A GL Dining restaurant. © 2026. Menu and prices subject to change.</p>
+  </div>
+</footer>
+</body>
+</html>
