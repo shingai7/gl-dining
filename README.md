@@ -21,7 +21,7 @@ Just open `index.html` in your browser. If you want to use a local server instea
 - `jobs.html`: open roles and the application form
 - `styles.css`: all our styling, with the design tokens at the top in `:root`
 - `site.js`: The Library's info, menu, specials, hours, the open/closed status, and the page behavior. Every page loads it
-- `img/`: the photos
+- `img/`: the photos (our own, taken at The Library in December 2026, exported as WebP)
 
 ## Pages
 
@@ -131,4 +131,3 @@ Stick to one owner per part.
 ## Known gaps and next steps
 
 - The application form needs to actually send somewhere before the site goes live, like a form service or an email setup
-- The photos are small (under 550px wide), so they look soft on big screens. We need bigger versions before launch
