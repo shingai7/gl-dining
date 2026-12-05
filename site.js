@@ -10,11 +10,11 @@ const LIB = {
     name:"The Library", eyebrow:"GL Dining · Across from campus", sub:"Bar & Grill · Est. 1920",
     lede:"An English-style meeting house in a 1920s home on Boyd Street. Hand-rolled pizzas, pub grub, a deep draft list and a shady patio, heated in winter and misted in summer.",
     addr:"607 W Boyd St, Norman, OK 73069", phone:"(405) 366-7465",
-        gallery:["img/library-bar.jpg","img/library-taps.jpg","img/library-patio.jpg"],
+        gallery:["img/front-entrance.webp","img/sign-close.webp"],
     hours:[[10,24],[11,24],[11,24],[11,24],[11,24],[11,26],[10,26]],
     specials:[
-      {img:"img/library-taps.jpg", title:"Happy Hour", when:"Every day · 3:00–6:00 pm", text:"½ price pizzas with a beverage purchase, and every draft beer is $2 off the menu price."},
-      {img:"img/library-bar.jpg", title:"MIO Beer Flights", when:"Made in Oklahoma", text:"Pick any 4 Oklahoma drafts, from Anthem, Stonecloud, COOP, Prairie, Roughtail, Skydance and 405 Brewing. Price varies slightly."}
+      {img:"img/bar-chalkboards.webp", title:"Happy Hour", when:"Every day · 3:00–6:00 pm", text:"½ price pizzas with a beverage purchase, and every draft beer is $2 off the menu price."},
+      {img:"img/bar-taps.webp", title:"MIO Beer Flights", when:"Made in Oklahoma", text:"Pick any 4 Oklahoma drafts, from Anthem, Stonecloud, COOP, Prairie, Roughtail, Skydance and 405 Brewing. Price varies slightly."}
     ],
     menuNote:"10\" hand-rolled pizzas · sandwiches come with pickle spear & chips",
     menu:[
@@ -106,7 +106,7 @@ const LIB = {
 };
 const DAYS=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
 /* Photo sizes, so the browser reserves the right space before each image loads */
-const IMG={"img/library-bar.jpg":[360,263],"img/library-patio.jpg":[447,447],"img/library-taps.jpg":[547,547]};
+const IMG={"img/bar-chalkboards.webp":[1800,1200],"img/bar-taps.webp":[1800,1200],"img/front-entrance.webp":[1800,1200],"img/sign-close.webp":[1600,1066],"img/sign-glow.webp":[1800,1200],"img/walkway-low.webp":[1800,1200]};
 
 /* =========================== LOGIC =========================== */
 const $=id=>document.getElementById(id);
@@ -157,7 +157,8 @@ function fillHours(){
   const today=chicagoNow().day;
   $("hours").innerHTML=[1,2,3,4,5,6,0].map(i=>`<tr${i===today?' class="today"':""}><th scope="row">${DAYS[i]}</th><td>${fmt(LIB.hours[i][0])} – ${fmt(LIB.hours[i][1])}</td></tr>`).join("");
 }
-function fillGallery(){ $("gallery").innerHTML=["img/library-bar.jpg","img/library-taps.jpg"].map(g=>img(g)).join(""); }
+const ALT={"img/front-entrance.webp":"The Library's front door under the green awning, with patio tables beside it","img/sign-close.webp":"The Library Bar & Grill sign on the brick wall"};
+function fillGallery(){ $("gallery").innerHTML=LIB.gallery.map(g=>img(g).replace('alt=""',`alt="${ALT[g]||""}"`)).join(""); }
 
 /* ----- behaviour, once the page has parsed ----- */
 document.addEventListener("DOMContentLoaded",()=>{
