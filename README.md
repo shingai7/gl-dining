@@ -87,6 +87,16 @@ Our repo is https://github.com/shingai7/gl-dining. shingai7 owns it, it's public
 2. Add to the repo piece by piece using the commit plan below. Everyone commits their own part from their own account
 3. Turn on Pages: Settings, then Pages, then Deploy from a branch. Pick the `main` branch and the `/ (root)` folder
 
+## How we worked
+
+We designed and built this site together as a team, in group sessions on one laptop (shingai7's). Because of that, most commits are authored by shingai7 and list the rest of the team as co-authors (`Co-authored-by`), so everyone's work shows on GitHub. All five of us took part in the sessions behind those commits:
+
+- **shingai7**: page structure and navigation
+- **jaxsonjennings**: design system, colors, type, and motion
+- **onyekwerechinedu04**: the menu and its data
+- **presleymayer**: specials, hours, and the Visit page
+- **Cisn0015**: the Jobs page, form, and GitHub Pages hosting
+
 ## Team commit plan
 
 We're building the repo in parts and each person owns one part. That way every commit actually adds something and everyone's work shows up. Since blu closed, the blu tasks moved to The Library's menu and specials
