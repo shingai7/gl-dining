@@ -4,11 +4,18 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>The Library · Bar &amp; Grill, Norman OK</title>
-<meta name="description" content="The Library, a bar and grill in a 1920s house across from campus at 607 W Boyd St, Norman. Hand-rolled pizzas, pub food, Oklahoma drafts and a shady patio.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="The Library, a bar and grill in a 1920 house across from campus at 607 W Boyd St, Norman. Hand-rolled pizzas, pub food, Oklahoma drafts and a shady patio.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="The Library · Bar &amp; Grill, Norman OK">
+<meta property="og:description" content="Hand-rolled pizzas, pub food and 30+ drafts in a 1920 house across from OU.">
+<meta property="og:image" content="https://shingai7.github.io/gl-dining/img/og-image.jpg">
+<meta property="og:url" content="https://shingai7.github.io/gl-dining/">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F3A2F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600&display=optional">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="styles.css">
 <script src="site.js"></script>
 </head>
@@ -16,49 +23,94 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <div class="wrap bar-in">
-    <a class="mark" href="index.html">The Library</a>
-    <nav aria-label="Pages"><a href="index.html" aria-current="page">Home</a><a href="menu.html">Menu</a><a href="visit.html">Visit</a><a href="jobs.html">Jobs</a></nav>
+    <div class="brand">
+      <img class="gl" src="img/gl-dining-logo-green.png" width="292" height="74" alt="GL Dining">
+      <span class="brand-div" aria-hidden="true"></span>
+      <a class="mark" href="index.html"><b>The Library</b><small>Bar &amp; Grill · Est. 1920</small></a>
+    </div>
+    <nav class="nav" aria-label="Pages"><a href="index.html" aria-current="page"><small>027</small>Home</a><a href="menu.html"><small>641</small>Menu</a><a href="visit.html"><small>917</small>Visit</a><a href="jobs.html"><small>331</small>Jobs</a><a href="contact.html"><small>384</small>Contact</a></nav>
   </div>
 </header>
 <main id="main">
   <section class="hero">
-    <img src="img/patio-walkway.webp" srcset="img/patio-walkway-1200.webp 1200w, img/patio-walkway.webp 2400w" sizes="100vw" width="2400" height="1600" alt="The Library's brick patio walkway, with holiday garland on the railing and trees overhead" fetchpriority="high" decoding="async">
+    <img src="img/front-entrance.webp" srcset="img/front-entrance-1000.webp 1000w, img/front-entrance.webp 1800w" sizes="100vw" width="1800" height="1200" alt="The front door of The Library under the green awning, with the sign on the brick wall and patio tables along the walk" fetchpriority="high" decoding="async">
     <div class="wrap hero-in">
-      <h1><span>The</span> Library</h1>
-      <p class="hero-sub">Bar &amp; grill on Boyd Street, pouring since 1920.</p>
-      <div class="hero-foot">
-        <p class="status" data-status></p><script>fillStatus()</script>
+      <h1><em>The</em>Library</h1>
+      <p class="hero-sub">Bar &amp; grill on Boyd Street. Talking out loud is encouraged.</p>
+      <div class="hero-row">
+        <p data-status="stamp"></p><script>fillStatus()</script>
         <div class="hero-actions">
-          <a class="btn btn-solid" href="menu.html">Read the menu</a>
-          <a class="btn btn-ghost" href="tel:+14053667465">Call (405) 366-7465</a>
+          <a class="btn btn-brass" href="menu.html">Read the menu</a>
+          <a class="btn btn-ghost" href="tel:+14053667465">Call<span class="hide-sm">&nbsp;(405) 366-7465</span></a>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="intro wrap" data-reveal=".intro-lede, .intro-facts">
-    <p class="intro-lede">An English-style meeting house in a 1920s home across from campus. Hand-rolled pizzas, pub food, a long draft list and a shady patio, heated in winter and misted in summer.</p>
-    <dl class="intro-facts">
-      <div><dt>Find us</dt><dd>607 W Boyd St<br>Norman, OK 73069</dd></div>
-      <div><dt>Happy hour</dt><dd>Every day, 3 to 6pm</dd></div>
-    </dl>
+  <section class="photo" style="--bg:url(img/holiday-room.webp)">
+  <div class="intro wrap" style="transform: translateY(-35px);" data-reveal=".intro-copy, .intro-subj">
+    <div class="intro-copy">
+      <p class="kicker">From the card catalog</p>
+      <h2>A pub you can check out any night of the week</h2>
+      <p>An English-inspired gathering place across from The University of Oklahoma campus, bringing people together over great food, drinks, and good company. Brought to you by GL Dining, where the stories get better with every round.</p>
+    </div>
+    <ul class="intro-subj"><li>Comfort food &amp; Norman's best happy hour</li><li>30+ beers on tap</li><li>Newly expanded patio <span class="tag" aria-hidden="true">New arrival</span></li><li>Game day on the TVs</li><li>Open till 2am Fri &amp; Sat</li></ul>
+  </div>
   </section>
 
-  <figure class="band wrap" data-reveal="img">
-    <img src="img/sign-glow.webp" width="1800" height="1200" alt="The Library Bar &amp; Grill sign and patio, seen past holiday garland" loading="lazy" decoding="async">
-  </figure>
+  <section id="deals" aria-labelledby="specials-h">
+  <div class="section wrap" data-reveal=".board">
+    <p class="kicker">Straight off the chalkboard</p>
+    <h2 class="section-h" id="specials-h">Daily deals &amp; specials</h2>
+    <div class="board">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="chalk"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4"/></filter><filter id="chalk-text" x="-5%" y="-20%" width="110%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2" result="d"/><feTurbulence type="fractalNoise" baseFrequency="2.2" numOctaves="1" seed="8" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.2 1.3" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></svg>
+      <svg class="doodle d-star d-tl" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 4 L23 16 L35 20 L23 24 L20 36 L17 24 L5 20 L17 16 Z" stroke="#F6DA7A"/></svg>
+      <svg class="doodle d-star d-tr" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 6 L22 18 L34 20 L22 22 L20 34 L18 22 L6 20 L18 18 Z" stroke="#A9D0EE"/><circle cx="34" cy="8" r="2" fill="#A9D0EE" stroke="none"/></svg>
+      <svg class="doodle d-star d-bl" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 8 L22 18 L32 20 L22 22 L20 32 L18 22 L8 20 L18 18 Z" stroke="#F4A9BD"/></svg>
+      <div class="board-top">
+        <svg class="doodle d-mug" viewBox="0 0 70 80" aria-hidden="true"><path d="M12 24 h36 v44 q0 6 -6 6 h-24 q-6 0 -6 -6z" stroke="#F1EDE3"/><path d="M48 32 h8 q8 0 8 9 v10 q0 9 -8 9 h-8" stroke="#F1EDE3"/><path d="M10 24 q2 -10 10 -8 q4 -9 12 -4 q7 -7 13 1 q8 -2 7 11" stroke="#FFF7E2"/><path d="M22 36 v28 M30 36 v28 M38 36 v28" stroke="#F6DA7A" stroke-dasharray="2 6"/></svg>
+        <svg class="doodle d-vine" viewBox="0 0 556 34" preserveAspectRatio="none" aria-hidden="true"><path d="M8 16 Q 38 4 68 16 Q 98 28 128 16 Q 158 4 188 16 Q 218 28 248 16 Q 278 4 308 16 Q 338 28 368 16 Q 398 4 428 16 Q 458 28 488 16 Q 518 4 548 16" stroke="#AEDCA2"/><path d="M38 10 q 8 -9 16 0 q -8 9 -16 0z" transform="rotate(-30 38 10)" stroke="#AEDCA2" fill="none"/><circle cx="58" cy="22" r="3" fill="#F4A9BD" stroke="none"/><circle cx="64" cy="20" r="2.6" fill="#F4A9BD" stroke="none"/><path d="M98 22 q 8 -9 16 0 q -8 9 -16 0z" transform="rotate(30 98 22)" stroke="#AEDCA2" fill="none"/><path d="M158 10 q 8 -9 16 0 q -8 9 -16 0z" transform="rotate(-30 158 10)" stroke="#AEDCA2" fill="none"/><circle cx="178" cy="22" r="3" fill="#F4A9BD" stroke="none"/><circle cx="184" cy="20" r="2.6" fill="#F4A9BD" stroke="none"/><path d="M218 22 q 8 -9 16 0 q -8 9 -16 0z" transform="rotate(30 218 22)" stroke="#AEDCA2" fill="none"/><path d="M278 10 q 8 -9 16 0 q -8 9 -16 0z" transform="rotate(-30 278 10)" stroke="#AEDCA2" fill="none"/><circle cx="298" cy="22" r="3" fill="#F4A9BD" stroke="none"/><circle cx="304" cy="20" r="2.6" fill="#F4A9BD" stroke="none"/><path d="M338 22 q 8 -9 16 0 q -8 9 -16 0z" transform="rotate(30 338 22)" stroke="#AEDCA2" fill="none"/><path d="M398 10 q 8 -9 16 0 q -8 9 -16 0z" transform="rotate(-30 398 10)" stroke="#AEDCA2" fill="none"/><circle cx="418" cy="22" r="3" fill="#F4A9BD" stroke="none"/><circle cx="424" cy="20" r="2.6" fill="#F4A9BD" stroke="none"/><path d="M458 22 q 8 -9 16 0 q -8 9 -16 0z" transform="rotate(30 458 22)" stroke="#AEDCA2" fill="none"/><path d="M518 10 q 8 -9 16 0 q -8 9 -16 0z" transform="rotate(-30 518 10)" stroke="#AEDCA2" fill="none"/><circle cx="538" cy="22" r="3" fill="#F4A9BD" stroke="none"/><circle cx="544" cy="20" r="2.6" fill="#F4A9BD" stroke="none"/></svg>
+        <svg class="doodle d-pizza" viewBox="0 0 80 80" aria-hidden="true"><path d="M10 18 Q40 4 70 18 L40 74 Z" stroke="#F6DA7A"/><path d="M10 18 Q40 4 70 18" stroke="#F4A9BD" stroke-width="5"/><circle cx="34" cy="30" r="5" stroke="#F4A9BD"/><circle cx="48" cy="38" r="4.5" stroke="#F4A9BD"/><circle cx="38" cy="50" r="4" stroke="#F4A9BD"/></svg>
+      </div>
+      <ul class="deals" id="specials-list"></ul><script>fillSpecials()</script>
+      <p class="board-foot"><svg class="doodle d-arrow" viewBox="0 0 60 24" aria-hidden="true"><path d="M4 16 q20 -14 46 -4 M42 4 l9 8 l-11 5" stroke="#F6DA7A"/></svg>Ask your server or bartender about this week's rotators and other specials!<svg class="doodle d-heart" viewBox="0 0 30 28" aria-hidden="true"><path d="M15 25 C4 16 2 10 6 6 C10 2 14 5 15 9 C16 5 20 2 24 6 C28 10 26 16 15 25Z" stroke="#F4A9BD"/></svg></p>
+    </div>
+  </div>
+  </section>
 
-  <section class="section wrap" aria-labelledby="specials-h" data-reveal="h2, .special, .special img">
-    <h2 id="specials-h">This week at the bar</h2>
-    <div class="specials" id="specials-list"></div><script>fillSpecials()</script>
-    <p class="more"><a class="link" href="menu.html">See the full menu</a> · <a class="link" href="visit.html">Hours &amp; directions</a></p>
+  <section class="slides-sec" aria-labelledby="look-h">
+  <div class="wrap">
+    <p class="kicker">Browse the stacks</p>
+    <h2 class="section-h" id="look-h">Take a look around</h2>
+    <div class="slides" id="slides" role="region" aria-roledescription="carousel" aria-label="Photos of The Library">
+      <div class="sl-track" id="sl-track" tabindex="0" aria-label="Photos, use the arrow keys to move"></div>
+      <button type="button" class="sl-btn sl-prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button type="button" class="sl-btn sl-next" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+    <div class="sl-dots" id="sl-dots"></div><script>fillSlides()</script>
+  </div>
   </section>
 </main>
 <footer class="foot">
   <div class="wrap foot-in">
-    <p class="mark">The Library</p>
-    <p>607 W Boyd St, Norman, OK 73069<br><a class="link" href="tel:+14053667465">(405) 366-7465</a></p>
-    <p class="fine">A GL Dining restaurant. © 2026. Menu and prices subject to change.</p>
+    <div class="foot-brand">
+      <p class="mark"><b>The Library</b></p>
+      <p class="motto">No late fees. Just late nights.</p>
+    </div>
+    <div class="foot-col">
+      <h2>Hours</h2>
+      <ul class="foot-hrs" id="foot-hours"></ul><script>fillFootHours()</script>
+    </div>
+    <div class="foot-col">
+      <h2>Find us</h2>
+      <p>607 W Boyd St<br>Norman, OK 73069</p>
+      <p><a href="tel:+14053667465">(405) 366-7465</a></p>
+    </div>
+    <nav class="foot-col" aria-label="Footer">
+      <h2>Sections</h2>
+      <a href="menu.html">Menu</a><a href="visit.html">Hours &amp; directions</a><a href="jobs.html">Join the staff</a><a href="contact.html">Contact &amp; FAQ</a>
+    </nav>
+    <p class="fine">Welcome to the good life! | A GL Dining restaurant. © 2026. | Menu and prices subject to change.</p>
   </div>
 </footer>
 </body>

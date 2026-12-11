@@ -3,12 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Jobs · The Library, Norman OK</title>
-<meta name="description" content="Work at The Library in Norman: bartenders, servers, cooks, barbacks and door staff. Shifts that fit a class schedule.">
+<title>Join the Staff · The Library, Norman OK</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Join the staff at The Library in Norman: bartenders, servers, cooks, barbacks and door staff. Tell us exactly when you can work.">
 <meta name="theme-color" content="#1F3A2F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600&display=optional">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="styles.css">
 <script src="site.js"></script>
 </head>
@@ -16,46 +17,141 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <div class="wrap bar-in">
-    <a class="mark" href="index.html">The Library</a>
-    <nav aria-label="Pages"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="visit.html">Visit</a><a href="jobs.html" aria-current="page">Jobs</a></nav>
+    <div class="brand">
+      <img class="gl" src="img/gl-dining-logo-green.png" width="292" height="74" alt="GL Dining">
+      <span class="brand-div" aria-hidden="true"></span>
+      <a class="mark" href="index.html"><b>The Library</b><small>Bar &amp; Grill · Est. 1920</small></a>
+    </div>
+    <nav class="nav" aria-label="Pages"><a href="index.html"><small>027</small>Home</a><a href="menu.html"><small>641</small>Menu</a><a href="visit.html"><small>917</small>Visit</a><a href="jobs.html" aria-current="page"><small>331</small>Jobs</a><a href="contact.html"><small>384</small>Contact</a></nav>
   </div>
 </header>
 <main id="main">
-  <header class="page-head">
+  <header class="page-head photo jobs-head" style="--bg:url(img/beer-taps-close.webp)">
     <div class="wrap">
-      <h1>Every great pub needs a great crew</h1>
-      <p class="page-sub">We're hiring bartenders, servers, cooks, barbacks and door staff. Shifts work around a class schedule, and every shift comes with a meal.</p>
+      <p class="call">331.7 · Careers</p>
+      <h1>Join our Team</h1>
+      <p class="page-sub">We're hiring bartenders, servers, cooks, barbacks and door staff. Add your name to our favorite story in Norman.</p>
     </div>
   </header>
-  <figure class="band wrap">
-    <img src="img/walkway-low.webp" width="1800" height="1200" alt="The patio walkway along the side of The Library" loading="lazy" decoding="async">
-  </figure>
-  <section class="section careers">
-    <div class="wrap">
-      <form id="jobForm" class="form">
-        <label><span>Full name</span><input id="job-name" autocomplete="name" required></label>
-        <label><span>Email</span><input id="job-email" type="email" autocomplete="email" required></label>
-        <label><span>Phone</span><input id="job-phone" type="tel" autocomplete="tel"></label>
-        <label><span>Position</span><select id="job-role"><option>Bartender</option><option>Server</option><option>Cook</option><option>Barback</option><option>Door / host</option></select></label>
-        <fieldset class="wide"><legend>When can you work?</legend>
-          <label class="check"><input type="checkbox"> Weekdays</label>
-          <label class="check"><input type="checkbox"> Nights</label>
-          <label class="check"><input type="checkbox"> Weekends</label>
-          <label class="check"><input type="checkbox"> Brunch</label>
+  <section>
+  <div class="wrap apply">
+    <aside class="apply-side">
+      <ul>
+        <li>About 5 minutes to fill out</li>
+        <li>Mark the exact shifts you can work</li>
+        <li>No experience? Tell us anyway</li>
+        <li>A manager will reach out</li>
+      </ul>
+    </aside>
+
+    <div>
+      <form id="jobForm" class="form" novalidate>
+        <div class="form-top"><h2>Staff card application</h2><span class="call">Form 331-L</span></div>
+
+        <fieldset class="step"><legend><i>1</i> What do you want to do?</legend>
+          <div class="roles" id="job-roles">
+            <label><input type="radio" name="role" value="Bartender" checked><span>Bartender</span></label>
+            <label><input type="radio" name="role" value="Server"><span>Server</span></label>
+            <label><input type="radio" name="role" value="Cook"><span>Cook</span></label>
+            <label><input type="radio" name="role" value="Barback"><span>Barback</span></label>
+            <label><input type="radio" name="role" value="Door / host"><span>Door / host</span></label>
+            <label><input type="radio" name="role" value="Open to anything"><span>Open to anything</span></label>
+          </div>
+          <input type="hidden" id="job-role" value="Bartender">
         </fieldset>
-        <label class="wide"><span>Experience, and anything else we should know</span><textarea id="job-notes" rows="4"></textarea></label>
-        <label class="wide"><span>Resume (optional)</span><input id="job-resume" type="file"></label>
-        <div class="wide submit-row"><button class="btn btn-solid" type="submit">Send application</button>
-        <p id="jobMsg" class="thanks" tabindex="-1" hidden>Thanks. This is a class demo form, so nothing was actually sent.</p></div>
+
+        <fieldset class="step"><legend><i>2</i> How do we reach you?</legend>
+          <div class="fields">
+            <label class="field wide"><span class="lbl">Full name <em>*</em></span><input id="job-name" autocomplete="name" required></label>
+            <label class="field"><span class="lbl">Email <em>*</em></span><input id="job-email" type="email" autocomplete="email" required></label>
+            <label class="field"><span class="lbl">Phone <em>*</em></span><input id="job-phone" type="tel" autocomplete="tel" required></label>
+          </div>
+        </fieldset>
+
+        <fieldset class="step" id="avail-step"><legend><i>3</i> When can you work?</legend>
+          <p class="avail-help">Tap every shift you're free. Tap a day or a shift name to fill the whole row or column.</p>
+          <div class="avail-box"><table class="avail" id="avail"></table></div><script>fillAvail()</script>
+          <div class="avail-foot"><p id="avail-count" aria-live="polite">No shifts marked yet</p><button type="button" class="textbtn" id="avail-clear">Clear all</button></div>
+          <p class="err" id="avail-err" hidden>Mark at least one shift so we know when to schedule you.</p>
+          <div class="fields">
+            <label class="field wide"><span class="lbl">Times you <u>can't</u> work <small>Classes, labs, another job, trips home</small></span><textarea id="job-cant" rows="3" placeholder="e.g. Tue/Thu until 1:30 for class, home for Thanksgiving week"></textarea></label>
+            <label class="field"><span class="lbl">Start date</span><input id="job-start" type="date"></label>
+            <label class="field"><span class="lbl">Hours per week</span><select id="job-hours"><option>Under 15</option><option selected>15–25</option><option>25–35</option><option>Full time</option></select></label>
+          </div>
+        </fieldset>
+
+                <fieldset class="step"><legend><i>4</i> A few quick questions</legend>
+          <div class="fields">
+          <div class="field wide q"><span class="lbl">Are you over 18 years of age? <em>*</em></span><div class="roles yn"><label><input type="radio" name="q-18" value="Yes" required><span>Yes</span></label><label><input type="radio" name="q-18" value="No"><span>No</span></label></div></div>
+          <div class="field wide q"><span class="lbl">Are you a citizen of, or legally permitted to work in, the United States? <em>*</em></span><div class="roles yn"><label><input type="radio" name="q-work" value="Yes" required><span>Yes</span></label><label><input type="radio" name="q-work" value="No"><span>No</span></label></div></div>
+          <div class="field wide q"><span class="lbl">Have you ever been convicted of a felony? <em>*</em></span><div class="roles yn"><label><input type="radio" name="q-felony" value="Yes" required><span>Yes</span></label><label><input type="radio" name="q-felony" value="No"><span>No</span></label></div><label class="explain" data-for="q-felony" hidden><span class="lbl">If yes, please explain</span><textarea name="q-felony-why" rows="2"></textarea></label></div>
+          <div class="field wide q"><span class="lbl">Have you ever been removed from a position? <em>*</em></span><div class="roles yn"><label><input type="radio" name="q-removed" value="Yes" required><span>Yes</span></label><label><input type="radio" name="q-removed" value="No"><span>No</span></label></div><label class="explain" data-for="q-removed" hidden><span class="lbl">If yes, please explain</span><textarea name="q-removed-why" rows="2"></textarea></label></div>
+          <div class="field wide q"><span class="lbl">Can you perform the essential duties of this job, with or without reasonable accommodation?</span><div class="roles yn"><label><input type="radio" name="q-ability" value="Yes"><span>Yes</span></label><label><input type="radio" name="q-ability" value="No"><span>No</span></label></div><label class="explain" data-for="q-ability" data-on="No" hidden><span class="lbl">If no, please explain</span><textarea name="q-ability-why" rows="2"></textarea></label></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="step"><legend><i>5</i> Education &amp; work history <small>(optional)</small></legend>
+          <div class="fields">
+            <label class="field"><span class="lbl">High school <small>School, city, year</small></span><input name="edu-hs"></label>
+            <label class="field"><span class="lbl">College or trade school <small>School, program, year</small></span><input name="edu-higher"></label>
+            <div class="field wide"><span class="lbl">Work experience <small>Most recent first</small></span>
+              <div class="work-row"><input name="work-1-place" placeholder="Where" aria-label="Job 1: where"><input name="work-1-role" placeholder="Your role" aria-label="Job 1: your role"><input name="work-1-when" placeholder="When" aria-label="Job 1: when"></div>
+              <div class="work-row"><input name="work-2-place" placeholder="Where" aria-label="Job 2: where"><input name="work-2-role" placeholder="Your role" aria-label="Job 2: your role"><input name="work-2-when" placeholder="When" aria-label="Job 2: when"></div>
+              <div class="work-row"><input name="work-3-place" placeholder="Where" aria-label="Job 3: where"><input name="work-3-role" placeholder="Your role" aria-label="Job 3: your role"><input name="work-3-when" placeholder="When" aria-label="Job 3: when"></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="step"><legend><i>6</i> Last thing</legend>
+          <div class="fields">
+          <div class="field wide q"><span class="lbl">Do we have your permission to verify these statements? <em>*</em></span><div class="roles yn"><label><input type="radio" name="q-verify" value="Yes" required><span>Yes</span></label><label><input type="radio" name="q-verify" value="No"><span>No</span></label></div></div>
+            <label class="field wide"><span class="lbl">Were you referred by a current or former staff member? <small>If so, tell us who, so we can thank them</small></span><input name="referred"></label>
+          </div>
+        </fieldset>
+
+          <div class="submit-row"><button class="btn btn-solid" type="submit">Send application</button><p>We'll be in touch soon.</p></div>
       </form>
+
+      <div id="jobDone" class="done" tabindex="-1" hidden>
+        <div class="libcard">
+          <span class="big-stamp" aria-hidden="true">Received<small>The Library</small></span>
+          <h2 id="card-hi">Thanks.</h2>
+          <p class="call">Your staff card is on file. A manager will reach out.</p>
+          <dl>
+            <dt>Name</dt><dd id="card-name"></dd>
+            <dt>Role</dt><dd id="card-role"></dd>
+            <dt>Start</dt><dd id="card-start"></dd>
+            <dt>Hours/wk</dt><dd id="card-hours"></dd>
+            <dt>Shifts</dt><dd><ul id="card-avail"></ul></dd>
+            <dt>Can't work</dt><dd id="card-cant"></dd>
+          </dl>
+        </div>
+          <p class="done-note">Need to fix something? <button type="button" class="textbtn" id="again">Edit my application</button></p>
+      </div>
     </div>
+  </div>
   </section>
 </main>
 <footer class="foot">
   <div class="wrap foot-in">
-    <p class="mark">The Library</p>
-    <p>607 W Boyd St, Norman, OK 73069<br><a class="link" href="tel:+14053667465">(405) 366-7465</a></p>
-    <p class="fine">A GL Dining restaurant. © 2026. Menu and prices subject to change.</p>
+    <div class="foot-brand">
+      <p class="mark"><b>The Library</b></p>
+      <p class="motto">No late fees. Just late nights.</p>
+    </div>
+    <div class="foot-col">
+      <h2>Hours</h2>
+      <ul class="foot-hrs" id="foot-hours"></ul><script>fillFootHours()</script>
+    </div>
+    <div class="foot-col">
+      <h2>Find us</h2>
+      <p>607 W Boyd St<br>Norman, OK 73069</p>
+      <p><a href="tel:+14053667465">(405) 366-7465</a></p>
+    </div>
+    <nav class="foot-col" aria-label="Footer">
+      <h2>Sections</h2>
+      <a href="menu.html">Menu</a><a href="visit.html">Hours &amp; directions</a><a href="jobs.html">Join the staff</a><a href="contact.html">Contact &amp; FAQ</a>
+    </nav>
+    <p class="fine">Welcome to the good life! | A GL Dining restaurant. © 2026. | Menu and prices subject to change.</p>
   </div>
 </footer>
 </body>

@@ -3,12 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Visit · The Library, Norman OK</title>
-<meta name="description" content="Hours, address and directions for The Library, 607 W Boyd St, Norman, OK. Open daily, until 2am Friday and Saturday.">
+<title>Hours &amp; Directions · The Library, Norman OK</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="Hours, address and directions for The Library, 607 W Boyd St, Norman, across from the OU campus.">
 <meta name="theme-color" content="#1F3A2F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600&display=optional">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="styles.css">
 <script src="site.js"></script>
 </head>
@@ -16,36 +17,89 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <div class="wrap bar-in">
-    <a class="mark" href="index.html">The Library</a>
-    <nav aria-label="Pages"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="visit.html" aria-current="page">Visit</a><a href="jobs.html">Jobs</a></nav>
+    <div class="brand">
+      <img class="gl" src="img/gl-dining-logo-green.png" width="292" height="74" alt="GL Dining">
+      <span class="brand-div" aria-hidden="true"></span>
+      <a class="mark" href="index.html"><b>The Library</b><small>Bar &amp; Grill · Est. 1920</small></a>
+    </div>
+    <nav class="nav" aria-label="Pages"><a href="index.html"><small>027</small>Home</a><a href="menu.html"><small>641</small>Menu</a><a href="visit.html" aria-current="page"><small>917</small>Visit</a><a href="jobs.html"><small>331</small>Jobs</a><a href="contact.html"><small>384</small>Contact</a></nav>
   </div>
 </header>
 <main id="main">
-  <header class="page-head">
+    <header class="page-head photo visit-head" style="--bg:url(img/visit-head-chalk.webp)">
     <div class="wrap">
-      <h1>Come by</h1>
-      <p class="page-sub">Across Boyd Street from campus, in the brick house with the green awning.</p>
+      <p class="call">917.66 · Norman, Oklahoma</p>
+      <h1>Bookmark this spot</h1>
+      <p class="page-sub"><span class="ps">A cozy old-house tavern.</span> <span class="ps">Look for the brick house with the green awning.</span><svg class="card-seal" viewBox="0 0 110 110" aria-hidden="true">
+        <defs><path id="seal-arc" d="M55 55 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0"/></defs>
+        <circle cx="55" cy="55" r="52" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="55" cy="55" r="28" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text fill="currentColor" style="font:700 10px 'Courier Prime','Courier New',monospace;letter-spacing:.2em"><textPath href="#seal-arc">THE LIBRARY · NORMAN OK · </textPath></text>
+        <text x="55" y="60" text-anchor="middle" fill="currentColor" style="font:700 14px 'Courier Prime','Courier New',monospace">1920</text>
+      </svg></p>
     </div>
   </header>
-  <section class="section wrap visit" data-reveal=".gallery img">
-    <div class="visit-main">
-      <p class="visit-addr">607 W Boyd St<br>Norman, OK 73069</p>
-      <p><a class="link" href="tel:+14053667465">(405) 366-7465</a></p>
-      <p class="status" data-status></p><script>fillStatus()</script>
-      <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Library%20607%20W%20Boyd%20St%20Norman%20OK" target="_blank" rel="noopener">Get directions</a>
+  <section>
+  <div class="section wrap visit-sec">
+    <div class="info">
+      <div class="info-col">
+        <h2 class="info-h">Find us</h2>
+        <p class="info-addr">607 W Boyd St<br>Norman, OK 73069</p>
+        <p><a class="link" href="tel:+14053667465">(405) 366-7465</a></p>
+        <p data-status="stamp stamp-ink"></p><script>fillStatus()</script>
+        <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=The%20Library%20607%20W%20Boyd%20St%20Norman%20OK" target="_blank" rel="noopener">Get directions</a>
+        <iframe class="map" src="https://www.google.com/maps?q=607+W+Boyd+St,+Norman,+OK+73069&output=embed" title="Map to The Library" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+      <div class="info-col">
+        <h2 class="info-h">Hours</h2>
+        <dl class="hrs" id="hours"></dl><script>fillHours()</script>
+      </div>
+      <div class="info-col">
+        <h2 class="info-h">Good to know</h2>
+        <dl class="know">
+          <div><dt>Parking</dt><dd>Our own lot, plus free street parking after 5pm.</dd></div>
+          <div><dt>Patio</dt><dd>Newly renovated: heated in winter, misted in summer, with blankets when it's chilly.</dd></div>
+          <div><dt>Proudly Norman</dt><dd>After class, after work, after the game: this town always finds its way back here. Norman's home, and we wouldn't want to pour anywhere else!</dd></div>
+        </dl>
+      </div>
     </div>
-    <table class="hours">
-      <caption>Hours</caption>
-      <tbody id="hours"></tbody>
-    </table><script>fillHours()</script>
-    <div class="gallery" id="gallery"></div><script>fillGallery()</script>
+  </div>
+  </section>
+  <section class="ou-band" aria-labelledby="town-h">
+  <div class="wrap ou-in">
+    <div class="ou-copy">
+      <p class="ou-kick">Sooner nation</p>
+      <h2 id="town-h">Game day at The Library</h2>
+      <p class="ou-lede">Wear your crimson and cream and come cheer on our favorite team with us. We're just west of Campus Corner, with TVs inside and out on the patio, and Sooner Magic on tap: rotating game-day specialty cocktails and tall boys.</p>
+    </div>
+    <div class="overdue">
+      <p class="od-joke">Tell your family you spent all night at the library. Technically, you did.</p>
+      <p class="od-line">Graduations, campus visits and family weekends: bring them by.</p>
+      <span class="od-stamp" aria-hidden="true">Excused</span>
+    </div>
+  </div>
   </section>
 </main>
 <footer class="foot">
   <div class="wrap foot-in">
-    <p class="mark">The Library</p>
-    <p>607 W Boyd St, Norman, OK 73069<br><a class="link" href="tel:+14053667465">(405) 366-7465</a></p>
-    <p class="fine">A GL Dining restaurant. © 2026. Menu and prices subject to change.</p>
+    <div class="foot-brand">
+      <p class="mark"><b>The Library</b></p>
+      <p class="motto">No late fees. Just late nights.</p>
+    </div>
+    <div class="foot-col">
+      <h2>Hours</h2>
+      <ul class="foot-hrs" id="foot-hours"></ul><script>fillFootHours()</script>
+    </div>
+    <div class="foot-col">
+      <h2>Find us</h2>
+      <p>607 W Boyd St<br>Norman, OK 73069</p>
+      <p><a href="tel:+14053667465">(405) 366-7465</a></p>
+    </div>
+    <nav class="foot-col" aria-label="Footer">
+      <h2>Sections</h2>
+      <a href="menu.html">Menu</a><a href="visit.html">Hours &amp; directions</a><a href="jobs.html">Join the staff</a><a href="contact.html">Contact &amp; FAQ</a>
+    </nav>
+    <p class="fine">Welcome to the good life! | A GL Dining restaurant. © 2026. | Menu and prices subject to change.</p>
   </div>
 </footer>
 </body>

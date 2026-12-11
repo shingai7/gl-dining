@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base href="/gl-dining/">
+<title>Checked out · The Library, Norman OK</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1F3A2F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="styles.css">
+<style>
+.lost{min-height:70vh;display:grid;place-items:center;padding:64px 20px}
+.lost-card{position:relative;max-width:520px;width:100%;background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--green);border-radius:3px;padding:40px 36px 36px;box-shadow:0 24px 50px -34px rgba(40,30,10,.55)}
+.lost-card h1{font:400 clamp(36px,6vw,52px)/1.05 var(--f-display);color:var(--green);margin:10px 0 14px}
+.lost-card p{font:400 18px/1.6 var(--f-serif);margin:0 0 26px}
+.lost-stamp{position:absolute;right:-14px;top:-18px;color:var(--stamp);border:3px solid;padding:6px 12px;font:700 16px/1 var(--f-call);letter-spacing:.12em;text-transform:uppercase;transform:rotate(8deg);background:var(--card)}
+.lost-btns{display:flex;flex-wrap:wrap;gap:12px}
+</style>
+</head>
+<body>
+<header class="bar">
+  <div class="wrap bar-in">
+    <div class="brand">
+      <img class="gl" src="img/gl-dining-logo-green.png" width="292" height="74" alt="GL Dining">
+      <span class="brand-div" aria-hidden="true"></span>
+      <a class="mark" href="index.html"><b>The Library</b><small>Bar &amp; Grill · Est. 1920</small></a>
+    </div>
+    <nav class="nav" aria-label="Pages"><a href="index.html"><small>027</small>Home</a><a href="menu.html"><small>641</small>Menu</a><a href="visit.html"><small>917</small>Visit</a><a href="jobs.html"><small>331</small>Jobs</a><a href="contact.html"><small>384</small>Contact</a></nav>
+  </div>
+</header>
+<main class="lost">
+  <div class="lost-card">
+    <span class="lost-stamp" aria-hidden="true">Checked out</span>
+    <p class="call">Error 404 · Page not found</p>
+    <h1>This book's been checked out</h1>
+    <p>We looked through every shelf and couldn't find that page. It may have moved, or the link might have a typo.</p>
+    <div class="lost-btns"><a class="btn btn-solid" href="index.html">Back to the front desk</a><a class="btn btn-line" href="menu.html">Browse the menu</a></div>
+  </div>
+</main>
+</body>
+</html>

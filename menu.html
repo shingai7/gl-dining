@@ -4,11 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Menu · The Library, Norman OK</title>
-<meta name="description" content="The Library's menu: appetizers, salads and soups, burgers and sammies, 10-inch hand-rolled pizzas, draft beer, bottles and wine.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="description" content="The Library's full menu: hand-rolled pizzas, burgers, sandwiches, nachos, salads, Oklahoma draft beer and wine.">
 <meta name="theme-color" content="#1F3A2F">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600&display=optional">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Serif+4:ital,wght@1,400&display=swap">
 <link rel="stylesheet" href="styles.css">
 <script src="site.js"></script>
 </head>
@@ -16,33 +17,55 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <div class="wrap bar-in">
-    <a class="mark" href="index.html">The Library</a>
-    <nav aria-label="Pages"><a href="index.html">Home</a><a href="menu.html" aria-current="page">Menu</a><a href="visit.html">Visit</a><a href="jobs.html">Jobs</a></nav>
+    <div class="brand">
+      <img class="gl" src="img/gl-dining-logo-green.png" width="292" height="74" alt="GL Dining">
+      <span class="brand-div" aria-hidden="true"></span>
+      <a class="mark" href="index.html"><b>The Library</b><small>Bar &amp; Grill · Est. 1920</small></a>
+    </div>
+    <nav class="nav" aria-label="Pages"><a href="index.html"><small>027</small>Home</a><a href="menu.html" aria-current="page"><small>641</small>Menu</a><a href="visit.html"><small>917</small>Visit</a><a href="jobs.html"><small>331</small>Jobs</a><a href="contact.html"><small>384</small>Contact</a></nav>
   </div>
 </header>
 <main id="main">
-  <header class="page-head has-photo">
+  <header class="page-head photo menu-head" style="--bg:url(img/menu-head-bar.webp)">
     <div class="wrap">
-      <img class="page-photo" src="img/dining-room.webp" width="1600" height="1066" alt="The Library's wood-paneled dining room, with menus on the tables and string lights along the beams" fetchpriority="high" decoding="async">
-      <h1>Menu</h1>
-      <p class="page-sub">10&quot; hand-rolled pizzas. Sandwiches and burgers come with a pickle spear and chips.</p>
-      <p class="page-meta"><span class="status" data-status></span><script>fillStatus()</script><span>Happy hour daily 3 to 6pm, all drafts $2 off</span></p>
+      <div>
+        <p class="call">641.5 · Food &amp; drink</p>
+        <h1>The Menu</h1>
+        <p class="page-sub">Eight chapters, no spoilers. Pub classics, shareable apps, and a full bar with 30+ drafts.</p>
+        <p class="page-meta"><span data-status="stamp stamp-ink"></span><script>fillStatus()</script><span>Happy hour daily 3–6pm · $2 off drafts &amp; house wine · <a class="link" href="index.html#deals">All deals</a> · <a class="link" href="library-menu.pdf" download>Download menu</a></span></p>
+      </div>
     </div>
   </header>
   <section class="menu">
-    <div class="wrap">
+    <div class="wrap m-layout">
+      <nav class="m-side" id="m-tabs" aria-label="Menu sections"></nav><script>fillMenuTabs()</script>
       <div class="menu-sheet">
-        <div class="m-tabs" role="tablist" aria-label="Menu sections" id="m-tabs"></div><script>fillMenuTabs()</script>
-        <div class="m-body" id="m-body" role="tabpanel" tabindex="0"></div><script>fillMenu()</script>
+        <div class="m-body" id="m-body"></div><script>fillMenu()</script>
+        <p class="m-ref"><b>This edition is reserved for in-house dining.</b> </p>
       </div>
     </div>
   </section>
 </main>
 <footer class="foot">
   <div class="wrap foot-in">
-    <p class="mark">The Library</p>
-    <p>607 W Boyd St, Norman, OK 73069<br><a class="link" href="tel:+14053667465">(405) 366-7465</a></p>
-    <p class="fine">A GL Dining restaurant. © 2026. Menu and prices subject to change.</p>
+    <div class="foot-brand">
+      <p class="mark"><b>The Library</b></p>
+      <p class="motto">No late fees. Just late nights.</p>
+    </div>
+    <div class="foot-col">
+      <h2>Hours</h2>
+      <ul class="foot-hrs" id="foot-hours"></ul><script>fillFootHours()</script>
+    </div>
+    <div class="foot-col">
+      <h2>Find us</h2>
+      <p>607 W Boyd St<br>Norman, OK 73069</p>
+      <p><a href="tel:+14053667465">(405) 366-7465</a></p>
+    </div>
+    <nav class="foot-col" aria-label="Footer">
+      <h2>Sections</h2>
+      <a href="menu.html">Menu</a><a href="visit.html">Hours &amp; directions</a><a href="jobs.html">Join the staff</a><a href="contact.html">Contact &amp; FAQ</a>
+    </nav>
+    <p class="fine">Welcome to the good life! | A GL Dining restaurant. © 2026. | Menu and prices subject to change.</p>
   </div>
 </footer>
 </body>
